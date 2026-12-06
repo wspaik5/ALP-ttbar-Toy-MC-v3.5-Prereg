@@ -1,0 +1,12 @@
+{
+ "g0": {
+  "passed": true,
+  "n_rows": 900,
+  "seeds_ok": true,
+  "n_mismatches": 0,
+  "mismatches": [],
+  "max_rel_deviation": 0.0
+ },
+ "runtime_s": 473.0,
+ "note": "Full tag and lambda_pos only. No combined or two-stage quantity was computed for seeds 50-99."
+}

@@ -1,0 +1,64 @@
+Frozen modules verified (MD5).
+v3.2 modules and reference data verified (MD5).
+v3.3 modules verified (MD5).
+v3.4 module and reference data verified (MD5).
+PASS  combined scan equals brute force (limit)
+PASS  combined scan equals brute force (thresholds, first in grid order)
+PASS  combined optimum on the full grid is not above the reduced-grid optimum
+PASS  t_p = None slice equals the one-dimensional scan
+PASS  stage-1 rule eps*=0.99: eps1 >= eps*, eps1 exact, threshold maximal
+PASS  stage-1 rule eps*=0.95: eps1 >= eps*, eps1 exact, threshold maximal
+PASS  stage-1 rule eps*=0.9: eps1 >= eps*, eps1 exact, threshold maximal
+PASS  stage-1 rule eps*=0.75: eps1 >= eps*, eps1 exact, threshold maximal
+PASS  stage-1 rule eps*=0.5: eps1 >= eps*, eps1 exact, threshold maximal
+PASS  stage-1 rule with ties: t1 = 1, eps1 = 0.8
+PASS  stage-1 rule uses only base vertices
+PASS  stage-1 boundary n=20, eps*=0.99: exactly ceil(eps* n) = 20 pass, eps1 >= eps*
+PASS  stage-1 boundary n=20, eps*=0.95: exactly ceil(eps* n) = 19 pass, eps1 >= eps*
+PASS  stage-1 boundary n=20, eps*=0.9: exactly ceil(eps* n) = 18 pass, eps1 >= eps*
+PASS  stage-1 boundary n=100, eps*=0.99: exactly ceil(eps* n) = 99 pass, eps1 >= eps*
+PASS  stage-1 boundary n=100, eps*=0.95: exactly ceil(eps* n) = 95 pass, eps1 >= eps*
+PASS  stage-1 boundary n=100, eps*=0.9: exactly ceil(eps* n) = 90 pass, eps1 >= eps*
+PASS  stage-1 boundary n=1000, eps*=0.99: exactly ceil(eps* n) = 990 pass, eps1 >= eps*
+PASS  stage-1 boundary n=1000, eps*=0.95: exactly ceil(eps* n) = 950 pass, eps1 >= eps*
+PASS  stage-1 boundary n=1000, eps*=0.9: exactly ceil(eps* n) = 900 pass, eps1 >= eps*
+PASS  stage-1 boundary n=47391, eps*=0.99: exactly ceil(eps* n) = 46918 pass, eps1 >= eps*
+PASS  stage-1 boundary n=47391, eps*=0.95: exactly ceil(eps* n) = 45022 pass, eps1 >= eps*
+PASS  stage-1 boundary n=47391, eps*=0.9: exactly ceil(eps* n) = 42652 pass, eps1 >= eps*
+PASS  stage-1 boundary n=50000, eps*=0.99: exactly ceil(eps* n) = 49500 pass, eps1 >= eps*
+PASS  stage-1 boundary n=50000, eps*=0.95: exactly ceil(eps* n) = 47500 pass, eps1 >= eps*
+PASS  stage-1 boundary n=50000, eps*=0.9: exactly ceil(eps* n) = 45000 pass, eps1 >= eps*
+PASS  stage-1 rule with unequal weights: boundary fraction 0.95 kept
+PASS  tie case: None and -4 select the same vertices; slice limit equal to 1e-12
+PASS  G1 passes when only the tied threshold differs (limits equal)
+PASS  G1 fails when the slice limit differs by more than 1e-9
+PASS  all predictions confirmed on a passing input
+PASS  verdict SUPPORTED when all Core confirmed
+PASS  tie on the C1 margin is REFUTED
+PASS  tie on the C2 margin is REFUTED
+PASS  tie on the C3 margin is REFUTED
+PASS  tie on the C4 margin is REFUTED
+PASS  tie on the S1 margin is REFUTED
+PASS  tie on the S2 margin is REFUTED
+PASS  tie on the S3 margin is REFUTED
+PASS  tie on the D1 margin is REFUTED
+PASS  tie on the D2 margin is REFUTED
+PASS  tie on the S4 margin is REFUTED
+PASS  tie on the S4 margin is REFUTED
+PASS  tie on the S4 margin is REFUTED
+PASS  C1 refuted alone -> PARTIAL
+PASS  C4 refuted alone -> PARTIAL
+PASS  C2 refuted -> NOT SUPPORTED
+PASS  C3 refuted -> NOT SUPPORTED
+PASS  S4 refuted does not change a SUPPORTED verdict
+PASS  non-finite Core input -> INDETERMINATE
+PASS  gate failure -> NOT EVALUATED
+PASS  ceiling failure -> INDETERMINATE
+PASS  G2 passes with 2/50 at the ceiling (t_comb_f)
+PASS  G2 fails with 3/50 at the ceiling (t_comb_f)
+PASS  G2 passes with 2/50 at the ceiling (t_comb_p)
+PASS  G2 fails with 3/50 at the ceiling (t_comb_p)
+PASS  G2 passes with 2/50 at the ceiling (t2s_0.95)
+PASS  G2 fails with 3/50 at the ceiling (t2s_0.95)
+
+58/58 logic tests passed

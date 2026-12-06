@@ -1,0 +1,9 @@
+Frozen modules verified (MD5).
+v3.2 modules and reference data verified (MD5).
+v3.3 modules verified (MD5).
+v3.4 module and reference data verified (MD5).
+G0 reproduction of v3.4: rows=900 mismatches=0 max rel. deviation=0.0e+00 -> PASS
+
+real	7m53.334s
+user	13m49.746s
+sys	0m6.859s

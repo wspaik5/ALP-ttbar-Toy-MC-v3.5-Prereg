@@ -1,0 +1,5 @@
+Frozen modules verified (MD5).
+v3.2 modules and reference data verified (MD5).
+v3.3 modules verified (MD5).
+v3.4 module and reference data verified (MD5).
+Smoke test (seed i=0, 3 arms x 6 x, 21.6 s): PASS
